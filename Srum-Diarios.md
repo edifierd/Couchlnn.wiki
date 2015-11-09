@@ -1,6 +1,6 @@
-### Planificación Demo 1 (4/11/2015)
+### Planificación Demo 1 (28/10/2015)
 
-Finalizados los laboratorios con los cuales se nos ha enseñado el manejo de ruby on rails, nos reunimos con nuestros clientes el día de la fecha para comenzar la planificación de la demo 1 en lo cual seleccionaremos junto con ellos cuales historias de usuario nos comprometemos a finalizar para el 18/11/2015. 
+Finalizados los laboratorios con los cuales se nos ha enseñado el manejo de ruby on rails, nos reunimos con nuestros clientes el día de la fecha para comenzar la planificación de la demo 1 en lo cual seleccionaremos junto con ellos cuales historias de usuario nos comprometemos a finalizar para el 11/11/2015. 
 El equipo de desarroladores y clientes pueden acceder a ver las historias de usuario seleccionadas en Pivotal Tracker, la cual es la herramienta utilizada para este proyecto, en la siguiente url: [Historias de Usuario - CouchInn](https://www.pivotaltracker.com/n/projects/1440228)
 
 ***
