@@ -19,3 +19,16 @@ Ademas estuvimos discutiendo como serán los modelos y las vistas. Y planeando c
   Por el momento los principales impedimentos han sido poder utilizar correctamente rails y el costo en tiempo que produce no ser ágiles utilizando el mismo. Por lo cual se ha necesito mas horas de las que se esperaba para ir avanzando. 
 
 ***
+
+18 de Noviembre
+
+Scrum diario
+
+1. ¿Que hicieron?
+Se corrigieron las historias de usuario rechazadas en el primer sprint, y se distribuyeron las historias de usuario inherentes al segundo sprint.
+
+2. ¿Que se va a hacer?
+Se comenzara con el desarrollo de las historias de usuario del 2do sprint.
+
+3. ¿Que impedimentos tengo?
+Problemas de adaptacion al framework MVC. 
