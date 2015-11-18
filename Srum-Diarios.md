@@ -19,16 +19,21 @@ Ademas estuvimos discutiendo como serán los modelos y las vistas. Y planeando c
   Por el momento los principales impedimentos han sido poder utilizar correctamente rails y el costo en tiempo que produce no ser ágiles utilizando el mismo. Por lo cual se ha necesito mas horas de las que se esperaba para ir avanzando. 
 
 ***
+### Planificación Demo 2 (11/11/2015)
 
-18 de Noviembre
+#ACA 
 
-Scrum diario
+***
 
-1. ¿Que hicieron?
+### Scrum diario (18/11/2015)
+
+1. ¿Qué se hizo?
 Se corrigieron las historias de usuario rechazadas en el primer sprint, y se distribuyeron las historias de usuario inherentes al segundo sprint.
 
-2. ¿Que se va a hacer?
+2. ¿Qué voy a hacer hoy?
 Se comenzara con el desarrollo de las historias de usuario del 2do sprint.
 
 3. ¿Que impedimentos tengo?
 Problemas de adaptacion al framework MVC. 
+
+***
