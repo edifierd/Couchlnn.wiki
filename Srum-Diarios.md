@@ -21,7 +21,7 @@ Ademas estuvimos discutiendo como serán los modelos y las vistas. Y planeando c
 ***
 ### Planificación Demo 2 (11/11/2015)
 
-#ACA 
+Se comenzó a planificar el desarrollo de las historias de usuario destinadas a presentar en la segunda demo, y a corregir las rechazadas en la primera. Se dividieron las historias de usuario equitativamente entre los programadores. Nos comprometimos a entregar la demo el miércoles 25/11/2015.
 
 ***
 
